@@ -1,0 +1,27 @@
+# Internal planning — not part of the published skill
+TODO.md
+
+# Claude Code per-project local settings (permissions allowlist etc.)
+.claude/
+
+# Eval / sanity-check workspaces — produced by skill runs, kept locally for reference
+sanity-check-*/
+eval-*/
+*-workspace/
+feedback.json
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Python (in case any scripts get added later)
+__pycache__/
+*.py[cod]
+.venv/
+venv/
